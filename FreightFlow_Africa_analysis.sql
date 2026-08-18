@@ -141,7 +141,7 @@ SELECT *, 'Least_rev' as Revenue_rank
 FROM 
 Least_rev;
 
---4.What is the total weight shipped per client — who are the top 10 by volume?
+--4.What is the total weight shipped per client â€” who are the top 10 by volume?
 SELECT TOP 10 clients.client_id, clients.company_name,
 SUM(shipments.weight_kg) as Total_Weight_kg
 FROM Shipments
@@ -156,7 +156,7 @@ Where damage_reported = 1
 Group by Cargo_type
 ORDER BY Damage_reprt desc;
 
---6.Show the monthly shipment volume trend for 2023 vs 2024 — is it growing or declining?
+--6.Show the monthly shipment volume trend for 2023 vs 2024 â€” is it growing or declining?
 
 SELECT DATEPART(Month, shipment_date) AS Months_num,
 DATEPART(Year, shipment_date) AS Years,
@@ -240,7 +240,7 @@ GROUP BY routes.Traffic_level
 ORDER BY DELAY desc;
 
 
---5.Is there a relationship between driver rating and average delay? (Group drivers into rating bands: below 3.5, 3.5–4.2, above 4.2)
+--5.Is there a relationship between driver rating and average delay? (Group drivers into rating bands: below 3.5, 3.5â€“4.2, above 4.2)
 SELECT 
 CASE 
 WHEN drivers.rating BETWEEN 0 AND 3.5 THEN '<=3.5'
@@ -414,7 +414,7 @@ SELECT *, 'Most Revenue' AS Remark
 FROM Mst_revenue;
 
 
---3.Which clients have had the most Delayed or Lost shipments — a potential churn risk?
+--3.Which clients have had the most Delayed or Lost shipments â€” a potential churn risk?
 WITH per_client AS
 (
 SELECT Clients.client_id, Clients.company_name,
@@ -460,7 +460,7 @@ credit_util AS
 SELECT *, Cost_per_client.Total_freight_cost_usd*100/Cost_per_client.credit_limit_usd As Credit_utilization_percnt,
 'Above 80% utilization' as Remark
 FROM Cost_per_client
----WHERE Cost_per_client.Total_freight_cost_usd >(SELECT (80.0* Cost_per_client.credit_limit_usd/100))
+
 ),
 per_client AS
 (
@@ -527,10 +527,6 @@ LEFT JOIN route_stats ON credit_util.Company_name=route_stats.Company_name
 WHERE status_percnt.Percnt_total >= 15;
 
 
-
-SELECT * FROM shipments;
-SELECT * FROM clients;
-SELECT * FROM routes;
 
 SELECT clients.Company_name, routes.origin_warehouse_id,
 routes.destination_name
