@@ -1,7 +1,6 @@
 <h1>FreightFlowAfrica_Analysis</h1> 
 
-<h4>FreightFlow Africa, in its first two years of operation, generated approximately $1.8M in total revenue across a client base of 20 companies.</h4>
-<h4>At the close of year two, leadership wanted to understand whether the business was at risk of losing any clients — and if so, what was driving that risk.</h4>
+<h4>FreightFlow Africa, in its first two years of operation, generated approximately $1.8M in total revenue across a client base of 20 companies. At the close of year two, leadership wanted to understand whether the business was at risk of losing any clients — and if so, what was driving that risk.</h4>
 
 <h3>FreightFlow Africa Dashboard</h3>
 
