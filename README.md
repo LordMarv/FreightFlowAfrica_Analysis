@@ -1,5 +1,7 @@
 <h1>FreightFlowAfrica_Analysis</h1> 
 
+<h4>FreightFlow Africa, in its first two years of operation, generated approximately $1.8M in total revenue across a client base of 20 companies.</h4>
+<h4>At the close of year two, leadership wanted to understand whether the business was at risk of losing any clients — and if so, what was driving that risk.</h4>
 
 <h3>FreightFlow Africa Dashboard</h3>
 
@@ -15,10 +17,6 @@
 <h3>Aberage Delay in Days:</h3><h4>1.5 days average delivery delay, network-wide</h4>
 <h3>High Risk Clients:</h3><h4>6 of 20 clients are high-risk (>15% of shipments delayed/lost), representing $614,625 in freight spend</h4>
 <h3>On-time Delivery rate(%):</h3><h4>The business had a 75% on-time delivery rate, but RT003 (Lagos–Kano) and RT011 (Accra–Lomé) are the worst-performing routes, at 47% and 41% late-arrival rates</h4>
-
-<h2>What problem was I solving?</h2>
-<h4>FreightFlow Africa, in its first two years of operation, generated approximately $1.8M in total revenue across a client base of 20 companies.</h4>
-<h4>At the close of year two, leadership wanted to understand whether the business was at risk of losing any clients — and if so, what was driving that risk.</h4>
 
 <h2>Why did it matter?</h2> 
 <h4>As FreightFlow Africa approached its second year of steady growth, leadership wanted to identify operational weaknesses proactively — before they scaled the business further.</h4>
